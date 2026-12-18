@@ -33,11 +33,11 @@
 ## Repository Structure
 
 ```
-├── README.md
 ├── data/        tr_data_22_24.csv, site_data.csv, division_data.csv
 ├── notebooks/   assignment_2.ipynb (Python analysis)
+├── pbi/         Power BI dashboard (.pbix) and page screenshots
 ├── plots/       Final refined visuals from the notebook, plus the Assignment 1 storyboard
-└── pbi/         Power BI dashboard (.pbix) and page screenshots
+└── README.md
 ```
 
 ## Data
