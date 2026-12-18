@@ -4,7 +4,7 @@
 
 ## Executive Summary
 
-**The problem.** A company's divisions ship goods to customers and between their own facilities, mostly through third-party carriers by truck, ocean container, air and parcel. Invoices for these shipments often arrive **weeks to months after the goods ship**. That delay makes it hard for the director of supply chain to budget for transportation costs and to assign costs to the right division.
+**The problem.** A company's divisions ship goods to customers and between their own facilities, mostly through third-party carriers by truck, ocean container, air and parcel. Invoices for these shipments often arrive weeks to months after the goods ship. That delay makes it hard for the director of supply chain to budget for transportation costs and to assign costs to the right division.
 
 **How I approached it, across three assignments:**
 
