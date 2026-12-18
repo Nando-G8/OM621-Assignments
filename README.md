@@ -4,9 +4,9 @@
 
 ## Executive Summary
 
-**The problem.** The company relies heavily on third-party carriers to ship goods to customers and between its own facilities using truck, ocean, air, and parcel transportation. One of the biggest challenges is that shipping invoices can take anywhere from a few weeks to several months to arrive. This makes it difficult for the director of supply chain to accurately budget for transportation expenses and determine which divisions are responsible for those costs.
+**The problem.** A company's divisions ship goods to customers and between their own facilities, mostly through third-party carriers by truck, ocean container, air and parcel. Invoices for these shipments often arrive **weeks to months after the goods ship**. That delay makes it hard for the director of supply chain to budget for transportation costs and to assign costs to the right division.
 
-**How I tackled this problem across three assignments:**
+**How I approached it, across three assignments:**
 
 | | Assignment | Tool | What it delivered |
 |---|---|---|---|
