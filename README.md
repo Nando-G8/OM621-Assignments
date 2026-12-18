@@ -83,6 +83,7 @@ Before touching the data, I defined **who** needs to act, **what** they need to 
 ## Assignment 2: Python Visual Analysis
 
 Using pandas and plotnine, I explored the invoice data and refined each visual from a default "before" chart to a focused "after" chart. 
+
 [`notebooks/assignment_2.ipynb`](notebooks/assignment_2.ipynb)
 
 **Key findings:**
