@@ -8,7 +8,7 @@
 
 **How I tackled this problem across three assignments:**
 
-| | Assignment | Tool | What it deliveref |
+| | Assignment | Tool | What it delivered |
 |---|---|---|---|
 | 1 | **The story** | Storytelling with data | Defined the audience, the 3-minute story, and a storyboard for solving the problem |
 | 2 | **The analysis** | Python (pandas, plotnine) | Explored 208,799 shipment invoices and built refined "before and after" visuals |
